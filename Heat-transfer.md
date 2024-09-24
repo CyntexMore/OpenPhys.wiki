@@ -60,7 +60,7 @@ Before we can begin using the `simulate_heat_transfer` function we need to speci
 An example of specifying these two variable is:
 ```rs
 let time_step = 0.1; // 0.1 seconds
-let equilibrium_threshold = 0.00001; // 10^-6
+let equilibrium_threshold = 1e-6; // 10^-6
 ```
 
 ### Using the `simulate_heat_transfer` function
