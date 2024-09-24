@@ -30,11 +30,10 @@ These are the returnable values from the `heat_transfer` function:
   - `total_heat_transferred` — Total heat transferred between the two objects in *Jules*
   - `final_temp_of_obj1` — The final temperature of `obj1`
   - `final_temp_of_obj2` — The final temperature of `obj2`
-  - `final_temperatures` — The final temperatures of both `obj1` and `obj2`
 
 Here's an example of how you could return one of these values:
 ```rs
-println!("Total time: {:.2} seconds", result.total_time());
+println!("Total time: {:.2} seconds", result.total_time);
 ```
 
 ### Creating new objects
